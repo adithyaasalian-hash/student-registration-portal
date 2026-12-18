@@ -1,0 +1,17 @@
+<?php ?>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Student Registration</title><link rel="stylesheet" href="assets/style.css"><script src="https://code.jquery.com/jquery-3.7.1.min.js"></script><script defer src="assets/script.js"></script></head><body>
+<header><div class="wrap nav"><a class="brand" href="index.php">Campus<span>Connect</span></a><nav><a class="active" href="index.php">Register</a><a href="students.php">Registered Students</a></nav></div></header>
+<main class="wrap page"><div class="intro"><small>STUDENT PORTAL</small><h1>Student Registration</h1><p>Enter your details below to complete your registration.</p></div>
+<section class="card"><div class="cardhead"><div><h2>Registration Form</h2><p>Fields marked * are required.</p></div><b>01 / 01</b></div>
+<form id="registration-form" action="register.php" method="post"><div class="grid">
+<div><label for="full_name">Full Name *</label><input id="full_name" name="full_name" maxlength="100" required placeholder="Enter full name"></div>
+<div><label for="usn">USN / Student ID *</label><input id="usn" name="usn" maxlength="30" required placeholder="Enter student ID"></div>
+<div><label for="email">Email Address *</label><input id="email" name="email" type="email" maxlength="150" required placeholder="name@example.com"></div>
+<div><label for="phone">Phone Number *</label><input id="phone" name="phone" type="tel" pattern="[0-9]{10}" maxlength="10" required placeholder="10-digit phone number"></div>
+<div><label for="course">Course / Department *</label><select id="course" name="course" required><option value="">Select course</option><option>Computer Science Engineering</option><option>Information Science Engineering</option><option>Electronics and Communication Engineering</option><option>Mechanical Engineering</option><option>Civil Engineering</option><option>Other</option></select></div>
+<div><label for="semester">Current Semester *</label><select id="semester" name="semester" required><option value="">Select semester</option><option>1st Semester</option><option>2nd Semester</option><option>3rd Semester</option><option>4th Semester</option><option>5th Semester</option><option>6th Semester</option><option>7th Semester</option><option>8th Semester</option></select></div>
+<div><label for="gender">Gender</label><select id="gender" name="gender"><option value="">Prefer not to say</option><option>Male</option><option>Female</option><option>Other</option></select></div>
+<div><label for="dob">Date of Birth</label><input id="dob" name="dob" type="date"></div>
+<div class="wide"><label for="address">Address *</label><textarea id="address" name="address" rows="3" required maxlength="500" placeholder="Enter your address"></textarea></div></div>
+<label class="check"><input type="checkbox" name="confirm" value="yes" required> I confirm that the information provided is correct.</label><button class="btn" type="submit">Submit Registration →</button><p class="hint">Submitted registrations are saved and can be viewed from the Registered Students page.</p></form></section></main>
+<footer><div class="wrap">© <span class="year"></span> CampusConnect · Student Registration System</div></footer></body></html>
